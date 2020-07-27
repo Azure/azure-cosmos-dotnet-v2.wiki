@@ -1,0 +1,1 @@
+score footer bot cooperation acctivate on azure module
